@@ -16,13 +16,14 @@
     "nodemon": "^3.1.14",
     "source-map-loader": "^5.0.0",
     "ts-loader": "^9.6.2",
+    "typescript": "^6.0.3",
     "webpack": "^5.108.1",
     "webpack-cli": "^7.1.0"
   },
   "dependencies": {
-    "@aczwink/acts-util-apilib": "^1.0.0",
-    "@aczwink/acts-util-core": "^1.0.0",
-    "@aczwink/acts-util-node": "^1.0.0",
+    "@aczwink/acts-util-apilib": "^1.0.3",
+    "@aczwink/acts-util-core": "^1.0.1",
+    "@aczwink/acts-util-node": "^1.1.2",
     "@dintero/money": "^1.1.11",
     "fast-csv": "^5.0.7",
     "js-yaml": "^5.2.0",

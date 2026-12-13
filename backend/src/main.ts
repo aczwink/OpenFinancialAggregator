@@ -26,7 +26,7 @@ import "./__http_registry";
 async function SetupServer()
 {
     console.log("Loading data...");
-    await GlobalInjector.Resolve(AccountService).LoadAllData();
+    await GlobalInjector().Resolve(AccountService).LoadAllData();
     console.log("Finished loading data...");
     
     const requestHandlerChain = Factory.CreateRequestHandlerChain();

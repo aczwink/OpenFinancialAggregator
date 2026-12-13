@@ -17,8 +17,8 @@
  * */
 import { Injectable } from "@aczwink/acts-util-node";
 import { AccountService, TransactionType } from "./AccountService";
-import { CalendarDate } from "../model/CalendarDate";
 import { Money } from "@dintero/money";
+import { CalendarDate } from "@aczwink/acts-util-node";
 
 @Injectable
 export class CreditCardService

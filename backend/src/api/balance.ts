@@ -17,8 +17,8 @@
  * */
 import { APIController, Get, Query } from "@aczwink/acts-util-apilib";
 import { AccountBalance, AccountService } from "../services/AccountService";
-import { CalendarDate } from "../model/CalendarDate";
 import { Of } from "@aczwink/acts-util-core";
+import { CalendarDate } from "@aczwink/acts-util-node";
 
 interface MonthlyBalance
 {

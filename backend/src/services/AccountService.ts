@@ -25,7 +25,7 @@ import YAML from "js-yaml";
 import * as csv from "fast-csv";
 import { Dictionary, ObjectExtensions, Of } from "@aczwink/acts-util-core";
 import { Money } from "@dintero/money";
-import { CalendarDate } from "../model/CalendarDate";
+import { CalendarDate } from "@aczwink/acts-util-node";
 
 export interface AccountBalance
 {
